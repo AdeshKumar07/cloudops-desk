@@ -1,0 +1,2 @@
+import { ArrowUpRight } from 'lucide-react';
+export default function StatCard({ label, value = 0, note = 'Live database data', icon: Icon, tone = 'blue' }) { return <article className="stat-card"><div className="stat-top"><span>{label}</span><span className={`stat-icon tone-${tone}`}><Icon size={17}/></span></div><div className="stat-value">{value}</div><div className="stat-foot"><span className="delta muted-delta"><ArrowUpRight size={13}/>{note}</span></div></article>; }
